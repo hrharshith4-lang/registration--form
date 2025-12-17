@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Student Registration</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<ul class="circles">
+    <li></li><li></li><li></li><li></li><li></li>
+    <li></li><li></li><li></li><li></li><li></li>
+</ul>
+
+<div class="container">
+    <h1>Student Registration</h1>
+    <p class="subtitle">Fill in the details to register</p>
+
+    <p id="error-msg"></p>
+
+    <form id="regForm" action="submit.php" method="POST">
+        <div class="field">
+            <input type="text" name="fullname" id="fullname" required>
+            <label>Full Name</label>
+        </div>
+
+        <div class="field">
+            <input type="email" name="email" id="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="field">
+            <input type="text" name="phone" id="phone" required>
+            <label>Phone</label>
+        </div>
+
+        <div class="field">
+            <select name="course" id="course" required>
+                <option value=""></option>
+                <option value="CSE">CSE</option>
+                <option value="ISE">ISE</option>
+                <option value="ECE">ECE</option>
+                <option value="ME">ME</option>
+            </select>
+            <label>Course</label>
+        </div>
+
+        <div class="field">
+            <textarea name="address" id="address" required></textarea>
+            <label>Address</label>
+        </div>
+
+        <div class="btn-wrapper">
+            <button type="submit" id="submitBtn">
+                <span class="btn-text">Register Now</span>
+                <span class="loader"></span>
+            </button>
+        </div>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
